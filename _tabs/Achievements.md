@@ -5,6 +5,13 @@ order: 2
 ---
 
 
+## Certified Defensive Security Analyst (CDSA) - Hackthebox
+
+> In progress...
+{: .prompt-warning }
+
+<br>
+
 ## Blue Team Level 1 (BTL1) - Security Blue Team
 
 ![](/assets/img/posts/certifications/2026-10-19-15-38-27.png)
